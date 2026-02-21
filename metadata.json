@@ -1,0 +1,5 @@
+{
+  "name": "TêxtilCalc - Conversor de Tecidos e Custos",
+  "description": "Ferramenta profissional para conversão de KG para metros, cálculo de custos e gestão de insumos para confecções.",
+  "requestFramePermissions": []
+}
